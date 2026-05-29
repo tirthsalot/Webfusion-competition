@@ -1,0 +1,960 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  opacity: 1;
+  transform: translate3d(0px, 0px, 0px);
+  background-color: #F8F1E8;
+}
+
+
+
+.top-announcement-bar {
+    background-color: #a3e2c9; 
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    z-index: 1050; 
+}
+
+.announcement-link {
+    color: #1b4332 ; 
+    font-size: 0.82rem;
+    letter-spacing: 1.5px;
+    font-family: 'Segoe UI', sans-serif;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    padding-bottom: 2px;
+}
+
+
+
+
+
+.cream{
+    background-color: #FEC9BA;
+    border-radius: 50px;
+    margin: 40px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+
+.cream:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+
+.corn{
+    color: #242940;
+    font-size: 70px;
+    transition: 0.3s ease;
+}
+
+
+.text3{
+    color: #635753;
+    transition: 0.3s ease;
+}
+
+
+.ice-cone{
+    width: 420px;
+    max-width: 100%;
+    margin-top: 30px;
+    transition: 0.5s ease;
+}
+
+
+.cream:hover .ice-cone{
+    transform: scale(1.08) rotate(-3deg);
+}
+
+
+.cream:hover .corn{
+    color: #111827;
+    letter-spacing: 2px;
+}
+
+
+.cream:hover .text3{
+    color: #3f3f3f;
+}
+
+
+.navbar-nav .nav-link {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: black ;
+    transition: color 0.3s ease, transform 0.3s ease;
+    padding: 0.5rem 1rem ;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #F57302 ;
+    transform: translateY(-2px);
+}
+.logo-text {
+    color: #F57302;
+    letter-spacing: 2px;
+}
+
+.top-bar {
+    background-color: greenyellow;
+    color: black;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+.h1{
+    color: #f7efef;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: 'Anton', sans-serif;
+    font-weight: 400; 
+}
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://w0.peakpx.com/wallpaper/65/739/HD-wallpaper-chocolate-ice-cream-ice-scoop-cream-chocolate.jpg') no-repeat center center/cover;
+    min-height: 90vh;
+    padding: 2rem;
+    box-shadow: 50px;
+    border-radius: 60px;
+    width: 90%;
+    align-items: center;
+    margin-left: 5rem;
+    
+}
+.hero-title{
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.hero-container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    width: 40rem;
+    margin-top: 25px;
+}
+.btn-custom {
+    background-color: #f1e9e9;
+    color: black;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-custom:hover {
+    background-color: #F57302;
+    color: white;
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(255, 111, 67, 0.4);
+}
+.text1{
+    color: #F57302;
+    font-size: 65px;
+    font-family: 'Anton', sans-serif;
+
+}
+.text2{
+    color: #5C5B59;
+    font-style: italic;
+    font-family: sans-serif;
+}
+.btn-contact{
+    color: black;
+}
+
+.bg-cream{
+    background: #f5f1eb;
+    padding: 80px 0;
+}
+
+
+.yogo{
+    font-size: 70px;
+    color: #242940;
+    letter-spacing: 2px;
+}
+
+
+.once{
+    color: #6b6b6b;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+.testimonial-box{
+    border-radius: 30px;
+    transition: 0.4s ease;
+    cursor: pointer;
+    background: #b17777;
+}
+
+
+.testimonial-box:hover{
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(230, 71, 8, 0.89) ;
+    background: #d45b09 ;
+}
+
+
+
+.testimonial-box p{
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+    transition: 0.3s ease;
+}
+
+
+.testimonial-box:hover p{
+    color: #ca6f07;
+}
+
+
+.testimonial-box h5{
+    color: #242940;
+    transition: 0.3s ease;
+}
+
+.testimonial-box:hover h5{
+    color: #ec8907;
+}
+
+
+.btn-contact:hover{
+    color: rgb(29, 13, 13);
+    background-color: #dfba9cc5;
+    box-shadow: 0 5px 10px rgb(247, 216, 187);
+    border-radius: 20px;   
+}
+
+.product-card{
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+
+.product-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+
+.product-card img{
+    transition: 0.4s ease;
+}
+
+.product-card:hover img{
+    transform: scale(1.08) rotate(-2deg);
+}
+
+
+.product-card h3{
+    transition: 0.3s ease;
+}
+
+.product-card:hover h3{
+    color: #ff7a00;
+}
+
+
+.product-card p{
+    transition: 0.3s ease;
+}
+
+.product-card:hover p{
+    color: #444 ;
+}
+.ice-cream{
+    color: #F57302;
+    font-size: 30px;
+    
+}
+.ice{
+     font-family: 'Poppins', sans-serif;
+     
+}
+.cream{
+    background-color: #FEC9BA;
+}
+.corn{
+    color: #242940;
+    font-size: 55px;
+}
+.text3{
+    color: #242940d7;
+    font-size: 20px;
+    line-height: 1.6;
+}
+.cream{
+    background-color: #FEC9BA;
+    border-radius: 50px;   
+    overflow: hidden;
+    margin: 30px;
+}
+
+.ice-cone{
+    width: 600px;
+    max-width: 100%;
+    margin-top: 40px;
+    margin-bottom: -72px;
+}
+.yogo{
+    font-size: 60px;
+    color: #F57302;
+}
+.once{
+    font-size: 18px;
+    color: black;
+}
+
+.yogo-section{
+    padding:40px 0;
+}
+
+
+
+.yogo-content{
+    width:95%;
+    margin:auto;
+    background:#242940;
+    border-radius:55px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    overflow:hidden;
+}
+
+
+.left-side{
+    width:50%;
+    text-align:center;
+    padding:60px;
+}
+
+.title{
+    font-family:'Anton', sans-serif;
+    font-size:90px;
+    color:#c9ff9c;
+    line-height:1;
+    margin-bottom:25px;
+}
+
+.description{
+    color:#c9ff9c;
+    font-size:20px;
+    line-height:1.6;
+    max-width:600px;
+    margin:auto;
+}
+
+
+.contact-btn{
+    display:inline-block;
+    margin-top:45px;
+    padding:15px 35px;
+
+    border:2px solid #c9ff9c;
+    border-radius:50px;
+
+    color:#c9ff9c;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.contact-btn:hover{
+    background:#c9ff9c;
+    color:#242940;
+}
+
+
+.right-side{
+    width:50%;
+}
+
+.right-side img{
+    max-width: 98%;
+    object-fit:cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+    border-radius:40px;
+    display:block;
+}
+.review-section{
+    padding:50px 20px;
+}
+
+
+.review-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+
+.review-card{
+    width:320px;
+    height:470px;
+    overflow:hidden;
+    border-radius:180px;
+    flex-shrink:0;
+}
+
+.review-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:0.4s;
+}
+
+.review-card:hover img{
+    transform:scale(1.05);
+}
+
+
+.review-text{
+    max-width:260px;
+    color:#ff7300;
+    font-size:20px;
+    line-height:1.5;
+    font-weight:500;
+}
+.yogo-lovers-banner {
+    
+    background: url('https://cdn.thewirecutter.com/wp-content/media/2026/04/TT-VEGAN-ICE-CREAMS-9449-1x2-1.jpg?width=2048&quality=75&crop=2:1&auto=webp') no-repeat center center/cover;
+    min-height: 550px; 
+    transition: transform 0.5s ease;
+}
+
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25); 
+    transition: background 0.4s ease;
+}
+
+.tracking-wide {
+    letter-spacing: 2px;
+}
+
+
+.btn-lovers-cta {
+    background: transparent;
+    color: #e9e2e2;
+    border: 2px solid #e7dddd;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    font-size: 0.95rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+
+.yogo-lovers-banner:hover .banner-overlay {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+
+.btn-lovers-cta:hover {
+    background-color: #f0e4e4;
+    color: #201f1f ;
+    transform: scale(1.06); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.site-footer {
+    background-color: #faf5ef;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.fw-black {
+    font-weight: 900;
+}
+
+.footer-logo-wrap {
+    position: relative;
+    cursor: pointer;
+}
+
+.rotating-logo {
+    position: relative;
+    transition: transform 0.4s ease;
+}
+
+.footer-logo-wrap:hover .rotating-logo {
+    transform: rotate(45deg);
+}
+
+.center-bowl {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.8rem;
+}
+
+
+.footer-nav a {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.footer-nav a:hover {
+    color: #ff6f43 ; 
+    transform: translateY(-3px);
+}
+
+
+.newsletter-form {
+    background-color: transparent;
+    border: 2px solid #222222;
+    border-radius: 50px;
+    padding: 2px;
+}
+
+.newsletter-form input::placeholder {
+    color: #999;
+}
+
+.newsletter-form input:focus {
+    box-shadow: none;
+    background-color: transparent;
+}
+
+
+.btn-subscribe-dark {
+    background-color: #1a2b32; 
+    color: #ffffff;
+    border-radius: 50px;
+    padding-left: 2.5rem ;
+    padding-right: 2.5rem ;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-subscribe-dark:hover {
+    background-color: #ff6f43; 
+    color: #ece8e8;
+    transform: scale(1.02);
+}
+
+.secondary-links a {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.secondary-links a:hover {
+    opacity: 1;
+    color: #ff6f43 ;
+}
+.email{
+    width: 450px;
+    align-items: center;
+    margin-left: 400px;
+}
+.yogo-content{
+    background:#242940;
+    border-radius:55px;
+    overflow:hidden;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    transition:0.4s ease;
+}
+
+
+.yogo-content:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 50px rgba(0,0,0,0.18);
+}
+
+
+.left-side{
+    width:50%;
+    padding:80px;
+    text-align:center;
+}
+
+
+.title{
+    font-family:'Anton', sans-serif;
+    font-size:90px;
+    line-height:1;
+    color:#c9ff9c;
+    margin-bottom:25px;
+
+    transition:0.3s ease;
+}
+
+
+.description{
+    color:#c9ff9c;
+    font-size:20px;
+    line-height:1.7;
+    max-width:600px;
+    margin:auto;
+
+    transition:0.3s ease;
+}
+
+
+.contact-btn{
+    display:inline-block;
+    margin-top:45px;
+    padding:16px 38px;
+
+    border:2px solid #c9ff9c;
+    border-radius:50px;
+
+    color:#c9ff9c;
+    text-decoration:none;
+    font-weight:600;
+
+    transition:0.3s ease;
+}
+
+
+.contact-btn:hover{
+    background:#c9ff9c;
+    color:#242940;
+}
+
+
+.right-side{
+    width:50%;
+    overflow:hidden;
+}
+
+
+.right-side img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+    transition:0.5s ease;
+}
+
+
+.yogo-content:hover .right-side img{
+    transform:scale(1.05);
+}
+
+
+
+@media(max-width:1200px){
+
+    .hero-title{
+        font-size:60px;
+    }
+
+    .text1,
+    .yogo,
+    .title{
+        font-size:55px;
+    }
+
+    .review-card{
+        width:260px;
+        height:380px;
+    }
+
+    .email{
+        width:100%;
+        margin-left:0;
+    }
+}
+
+
+
+@media(max-width:992px){
+
+
+    .navbar-brand{
+        margin:0 auto;
+    }
+
+    .navbar-nav{
+        text-align:center;
+        padding-top:15px;
+    }
+
+
+    .hero-section{
+        width:95%;
+        margin:auto;
+        min-height:70vh;
+        border-radius:35px;
+        padding:20px;
+    }
+
+    .hero-container{
+        width:100%;
+    }
+
+    .hero-title{
+        font-size:50px;
+    }
+
+
+    .text1,
+    .yogo,
+    .title{
+        font-size:48px;
+    }
+
+    .corn{
+        font-size:50px;
+    }
+
+    .text2,
+    .text3,
+    .description,
+    .once{
+        font-size:17px;
+    }
+
+
+    .product-card{
+        padding:25px;
+    }
+
+
+    .yogo-content{
+        flex-direction:column;
+    }
+
+    .left-side,
+    .right-side{
+        width:100%;
+    }
+
+    .left-side{
+        padding:50px 30px;
+    }
+
+    .right-side img{
+        border-radius:0;
+    }
+
+
+    .review-container{
+        gap:20px;
+    }
+
+    .review-text{
+        max-width:100%;
+        text-align:center;
+    }
+
+
+    .newsletter-form{
+        flex-direction:column;
+        gap:10px;
+        border:none;
+    }
+
+    .newsletter-form input{
+        border:2px solid #222 !important;
+        border-radius:50px;
+    }
+
+    .btn-subscribe-dark{
+        width:100%;
+    }
+
+    .email{
+        width:100%;
+        margin-left:0;
+    }
+}
+
+
+
+@media(max-width:768px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+
+    .top-bar{
+        font-size:12px;
+        padding:10px;
+    }
+
+
+    .hero-section{
+        min-height:60vh;
+        border-radius:25px;
+        margin:auto;
+        padding:15px;
+    }
+
+    .hero-title{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .btn-custom{
+        font-size:14px;
+        padding:12px 20px ;
+    }
+
+
+    .text1,
+    .yogo,
+    .title,
+    .corn{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+
+    .text2,
+    .text3,
+    .description,
+    .once{
+        font-size:15px;
+        line-height:1.6;
+    }
+
+
+    .cream{
+        margin:15px;
+        border-radius:25px;
+    }
+
+    .ice-cone{
+        width:280px;
+        margin-bottom:-30px;
+    }
+
+
+    .product-card img{
+        width:100%;
+        max-width:220px;
+        margin:auto;
+    }
+
+    .ice-cream{
+        font-size:24px;
+    }
+
+
+    .testimonial-box{
+        border-radius:20px;
+    }
+
+
+    .yogo-content{
+        border-radius:25px;
+    }
+
+    .left-side{
+        padding:40px 20px;
+    }
+
+    .contact-btn{
+        padding:14px 22px;
+        font-size:14px;
+    }
+
+
+    .review-card{
+        width:220px;
+        height:320px;
+        border-radius:120px;
+    }
+
+    .review-text{
+        font-size:17px;
+        padding:10px;
+    }
+
+
+    .yogo-lovers-banner{
+        min-height:350px;
+        border-radius:25px !important;
+    }
+
+    .banner-content h2{
+        font-size:40px;
+    }
+
+    .banner-content p{
+        font-size:15px;
+    }
+
+
+    .footer-nav{
+        gap:15px;
+    }
+
+    .footer-nav a{
+        font-size:12px;
+    }
+
+    .secondary-links{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .newsletter-box{
+        padding:0 !important;
+    }
+}
+
+
+
+@media(max-width:480px){
+
+    .hero-title{
+        font-size:30px;
+    }
+
+    .text1,
+    .yogo,
+    .title,
+    .corn{
+        font-size:30px;
+    }
+
+    .review-card{
+        width:180px;
+        height:260px;
+    }
+
+    .ice-cone{
+        width:220px;
+    }
+
+    .btn-custom,
+    .contact-btn,
+    .btn-lovers-cta{
+        font-size:12px;
+        padding:12px 18px !important;
+    }
+}
